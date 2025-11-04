@@ -5,7 +5,7 @@
         static void Main(string[] args)
         {
             Console.WriteLine("for git test");
-            Console.WriteLine("11/4 deving");
+            Console.WriteLine("11/4 dev finish");
         }
     }
 }
